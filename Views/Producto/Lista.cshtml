@@ -1,0 +1,26 @@
+@model IEnumerable<DetalleMVC.Models.Producto>
+
+@{
+    ViewData["Title"] = "Lista de Porductos";
+}
+
+<h1>Lista de Productos</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var Producto in Model){
+            <tr>
+                <td>@Producto.Id</td>
+                <td>@Producto.Nombre</td>
+                <td>@Producto.Precio</td>
+            </tr>
+        }
+    </tbody>
+</table>
